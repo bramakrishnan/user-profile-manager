@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 248 248 248;
+}
+html, body, #root { height: 100%; }
+body { background-color: rgb(var(--bg)); color: #111827; }
+
+/* Keep base anchor styles as plain CSS to avoid @apply issues with custom colors */
+a { color: #182B49; }
+a:hover { text-decoration: underline; }
